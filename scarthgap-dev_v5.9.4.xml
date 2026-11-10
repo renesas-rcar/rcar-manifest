@@ -7,7 +7,7 @@
 
   <default remote="github"/>
 
-  <project name="poky" path="poky" remote="yocto" revision="64e69ed23703f6358ec431d3f5f1f8483f974cae"/>
-  <project name="meta-openembedded" path="meta-openembedded" remote="oe" revision="b5874ea07d69919d9b40d59f2c2f0bbd24bc3259"/>
+  <project name="poky" path="poky" remote="yocto" revision="4fb7016a07507683359ebd620f1951fd5ea44bfa"/>
+  <project name="meta-openembedded" path="meta-openembedded" remote="oe" revision="2db6aece32c7f8ebf6015b468e1b4e21de072e3b"/>
   <project name="meta-renesas" path="meta-renesas" revision="89dddd954b07520b6b3f0aba90f69404646ce8b8"/>
 </manifest>
