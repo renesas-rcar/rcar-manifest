@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote fetch="https://git.openembedded.org/" name="bitbake"/>
+  <remote fetch="https://git.openembedded.org/" name="oe-core"/>
+  <remote fetch="https://git.openembedded.org/" name="meta-oe"/>
+  <remote fetch="https://git.yoctoproject.org/" name="meta-yocto"/>
+  <remote fetch="https://github.com/renesas-rcar/" name="meta-renesas"/>
+
+  <default remote="meta-renesas"/>
+
+  <project name="bitbake" path="bitbake" remote="bitbake" revision="634f8dede6b9d71b5a6691499fd05a8678b46eae"/>
+  <project name="openembedded-core" path="openembedded-core" remote="oe-core" revision="419c1b0f1ed0e3ce22b1022061f763d007883121"/>
+  <project name="meta-openembedded" path="meta-openembedded" remote="meta-oe" revision="4ec8afbfcf4ce50d8a5273065214c9a8d5eca27a"/>
+  <project name="meta-yocto" path="meta-yocto" remote="meta-yocto" revision="43946d08974e61361f6313ae348c5d87c12be934"/>
+  <project name="meta-renesas" path="meta-renesas" revision="65cd43490cd63f01c6cb3f15d23264b2c620ef4c"/>
+</manifest>
