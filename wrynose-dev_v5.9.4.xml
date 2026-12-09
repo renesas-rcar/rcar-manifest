@@ -9,9 +9,9 @@
 
   <default remote="meta-renesas"/>
 
-  <project name="bitbake" path="bitbake" remote="bitbake" revision="51fd94a67fa17650a9ff623492005972bbc7d26f"/>
-  <project name="openembedded-core" path="openembedded-core" remote="oe-core" revision="0f03c732a0a2d0506b41b1abe60b3f368b2300dc"/>
-  <project name="meta-openembedded" path="meta-openembedded" remote="meta-oe" revision="f28a144aa0a0ae05ca2ee91e1aef6aa05f6a12db"/>
-  <project name="meta-yocto" path="meta-yocto" remote="meta-yocto" revision="7c25b11156553145fa6b241a2d4f65d94438f804"/>
+  <project name="bitbake" path="bitbake" remote="bitbake" revision="6e260eb6ab1631607ea414d9ff8ede1155faa5d9"/>
+  <project name="openembedded-core" path="openembedded-core" remote="oe-core" revision="16a03ed6c2db2fa1d7edac4f288a74958a00eb9f"/>
+  <project name="meta-openembedded" path="meta-openembedded" remote="meta-oe" revision="e720cf76b3437f106682805e21e9dfcd0558d6ea"/>
+  <project name="meta-yocto" path="meta-yocto" remote="meta-yocto" revision="e941c69844c28fc40c4f149251f7281207525abe"/>
   <project name="meta-renesas" path="meta-renesas" revision="522989b6d8f9496a2f256e502e8d51fdca681470"/>
 </manifest>
